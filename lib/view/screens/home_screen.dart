@@ -95,7 +95,7 @@ context.read<TodoProvider>().addTodo(
 Todo(
 title: controller.text,
 category: category,
-color: color.value,
+color: color.toARGB32(),
 ),
 );
 Navigator.pop(context);

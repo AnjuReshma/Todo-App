@@ -22,7 +22,7 @@ child: Container(
 decoration: BoxDecoration(
 borderRadius: BorderRadius.circular(16),
 gradient: LinearGradient(
-colors: [Color(todo.color).withOpacity(0.1), Color(todo.color).withOpacity(0.05)],
+colors: [Color(todo.color).withAlpha((0.1*255).round()), Color(todo.color).withAlpha((0.05*255).round())],
 begin: Alignment.topLeft,
 end: Alignment.bottomRight,
 ),
